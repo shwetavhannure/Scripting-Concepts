@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Methods Using User Choice</title>
+</head>
+<body>
+<script>
+    let arr = [10, 20, 30, 40, 50];
+    document.write("<h3>Original Array:</h3>" + arr + "<br><br>");
+
+    let choice = prompt(
+        "Choose an array method:\n" +
+        "1. push\n" +
+        "2. pop\n" +
+        "3. unshift\n" +
+        "4. shift\n" +
+        "5. length\n" +
+        "6. indexOf\n" +
+        "7. join"
+    );
+
+    switch (choice) {
+        case "1":
+            let pushVal = prompt("Enter value to push:");
+            arr.push(pushVal);
+            document.write("After push(): " + arr);
+            break;
+
+        case "2":
+            arr.pop();
+            document.write("After pop(): " + arr);
+            break;
+
+        case "3":
+            let unshiftVal = prompt("Enter value to unshift:");
+            arr.unshift(unshiftVal);
+            document.write("After unshift(): " + arr);
+            break;
+
+        case "4":
+            arr.shift();
+            document.write("After shift(): " + arr);
+            break;
+
+        case "5":
+            document.write("Length of array: " + arr.length);
+            break;
+
+        case "6":
+            let search = prompt("Enter value to find index:");
+            document.write("Index of " + search + ": " + arr.indexOf(Number(search)));
+            break;
+
+        case "7":
+            document.write("After join('-'): " + arr.join("-"));
+            break;
+
+        default:
+            document.write("Invalid choice");
+    }
+</script>
+</body>
+</html>

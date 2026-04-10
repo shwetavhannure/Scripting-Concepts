@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dropdown Change Alert</title>
+</head>
+<body>
+    <h3>Select a course:</h3>
+
+    <select id="courseDropdown" onchange="showAlert()">
+        <option value="">--Select--</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="Web Dev">Web Development</option>
+    </select>
+
+    <script>
+        function showAlert() {
+            var selectedValue = document.getElementById("courseDropdown").value;
+            alert("You selected: " + selectedValue);
+        }
+    </script>
+</body>
+</html>

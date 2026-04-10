@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Validation</title>
+</head>
+<body>
+
+<h3>Age Check</h3>
+
+<input type="number" id="age" placeholder="Enter your age">
+<button onclick="checkAge()">Submit</button>
+
+<p id="result" style="color:red;"></p>
+
+<script>
+
+function checkAge() {
+
+    let age = document.getElementById("age").value;
+    let result = document.getElementById("result");
+    result.innerHTML = "";
+
+    try {
+
+        if (age === "") {
+            throw "Age cannot be empty";
+        }
+
+        if (age < 18) {
+            throw "You must be at least 18 years old";
+        }
+
+        alert("Access granted");
+
+    } catch (error) {
+
+        result.style.color = "red";
+        result.innerHTML = error;
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

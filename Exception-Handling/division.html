@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exception Handling - Division</title>
+</head>
+<body>
+
+<h3>Division Program</h3>
+
+<label>Enter Numerator:</label>
+<input type="number" id="num1"><br><br>
+
+<label>Enter Denominator:</label>
+<input type="number" id="num2"><br><br>
+
+<button onclick="divideNumbers()">Divide</button>
+
+<p id="result"></p>
+
+<script>
+
+function divideNumbers() {
+
+    let result = document.getElementById("result");
+    result.innerHTML = "";
+
+    try {
+
+        let num1 = document.getElementById("num1").value;
+        let num2 = document.getElementById("num2").value;
+
+        if (num1 === "" || num2 === "") {
+            throw "Both numbers are required";
+        }
+
+        if (num2 == 0) {
+            throw "Cannot divide by zero";
+        }
+
+        let division = num1 / num2;
+        result.style.color = "green";
+        result.innerHTML = "Result: " + division;
+
+    } catch (error) {
+
+        result.style.color = "red";
+        result.innerHTML = "Error: " + error;
+
+    } finally {
+
+        console.log("Division operation completed.");
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

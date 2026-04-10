@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cursor Event</title>
+</head>
+<body>
+    <input type="text" id="myInput">
+    <p id="msg"></p>
+
+    <script>
+        let input = document.getElementById("myInput");
+        let msg = document.getElementById("msg");
+
+        input.addEventListener("mouseenter", function() {
+            msg.innerHTML = "Cursor entered the input field!";
+        });
+
+        input.addEventListener("mouseleave", function() {
+            msg.innerHTML = "Cursor left the input field!";
+        });
+    </script>
+</body>
+</html>
