@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Close Warning</title>
+</head>
+<body>
+
+    <h2>Type something then try closing the tab</h2>
+
+    <input type="text" placeholder="Type here...">
+
+    <script>
+        window.addEventListener("beforeunload", function (event) {
+            event.preventDefault();
+            event.returnValue = "";
+        });
+    </script>
+</body>
+</html>

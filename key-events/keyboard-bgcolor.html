@@ -1,0 +1,27 @@
+<!--Change bgcolor when any key is pressed-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyboard Background Color</title>
+</head>
+<body onkeydown="changeBg()">
+
+    <h2>Press any key to change background color</h2>
+    <p>Open console to see the color value</p>
+
+    <script>
+        function changeBg() {
+            let colors = "0123456789ABCDEF";
+            let hexColor = "#";
+
+            for (let i = 0; i < 6; i++) {
+                hexColor += colors[Math.floor(Math.random() * 16)];
+            }
+
+            document.body.style.backgroundColor = hexColor;
+
+            console.log("Background Color:", hexColor);
+        }
+    </script>
+</body>
+</html>
